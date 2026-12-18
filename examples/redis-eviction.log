@@ -1,0 +1,4 @@
+2026-12-18T11:20:01Z WARN  [cache] Redis evicted_keys=184203 used_memory=7.98G maxmemory=8.00G
+2026-12-18T11:20:04Z ERROR [cache] OOM command not allowed when used memory > 'maxmemory'
+2026-12-18T11:20:09Z WARN  [product-api] cache miss ratio jumped to 61%, falling through to primary DB
+2026-12-18T11:20:15Z ERROR [product-api] DB read latency p99 2.4s, connection pool waiting=42

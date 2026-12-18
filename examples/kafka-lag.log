@@ -1,0 +1,4 @@
+2026-12-18T12:01:00Z INFO  [consumer] group=invoice-workers topic=invoices partition=3 records-lag=982311
+2026-12-18T12:01:30Z WARN  [consumer] consumer lag growing: 1.2M records behind, produce rate 14k/s, consume rate 3k/s
+2026-12-18T12:02:10Z WARN  [consumer] (Re-)joining group due to max.poll.interval.ms exceeded, triggering rebalance
+2026-12-18T12:02:45Z ERROR [consumer] offset commit failed after rebalance, reprocessing batch

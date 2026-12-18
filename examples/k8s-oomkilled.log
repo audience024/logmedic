@@ -1,0 +1,4 @@
+2026-12-18T10:02:11Z Warning  BackOff    pod/payment-worker-7d9f4  Back-off restarting failed container
+2026-12-18T10:02:11Z Warning  OOMKilling pod/payment-worker-7d9f4  Memory cgroup out of memory: Killed process 412 (java)
+2026-12-18T10:02:12Z Normal   Killing    pod/payment-worker-7d9f4  Container payment-worker exceeded memory limit 1Gi, exit code 137, reason OOMKilled
+2026-12-18T10:03:40Z Warning  CrashLoopBackOff pod/payment-worker-7d9f4  restart count 6

@@ -1,0 +1,4 @@
+2026-12-18T09:14:02Z ERROR [order-api] HikariPool-1 - Connection is not available, request timed out after 30000ms
+2026-12-18T09:14:02Z WARN  [order-api] HikariPool-1 - Pool stats (total=50, active=50, idle=0, waiting=137)
+2026-12-18T09:14:05Z ERROR [order-api] org.postgresql.util.PSQLException: FATAL: remaining connection slots are reserved for non-replication superuser connections
+2026-12-18T09:14:07Z ERROR [checkout] POST /checkout 503 - connection timeout acquiring JDBC connection
